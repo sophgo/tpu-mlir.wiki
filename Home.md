@@ -4,4 +4,5 @@ Welcome to the tpu-mlir wiki!
 
 * If you are intersted in TPU-MLIR, you can join us by Email:<opensource@sophgo.com>, or by WeChat:
 
-![tpu-mlir](https://user-images.githubusercontent.com/10864766/195081818-38b3b818-8003-487a-8414-b65a6d906e5f.jpg)
+<img width="278" alt="image" src="https://user-images.githubusercontent.com/10864766/195083228-d156c51a-d0d5-4ab8-9445-0e5a8964e967.png">
+
