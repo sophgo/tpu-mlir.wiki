@@ -1,6 +1,6 @@
 Welcome to the tpu-mlir wiki!
 
-* TPU-MLIR offical site: [TPU-MLIR](https://tpumlir.org)
+* TPU-MLIR official website: [TPU-MLIR](https://tpumlir.org)
 
 * If you are intersted in TPU-MLIR, you can join us by Email:<opensource@sophgo.com>, or by WeChat:
 
