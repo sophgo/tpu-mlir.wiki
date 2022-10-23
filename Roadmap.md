@@ -34,6 +34,13 @@ run_calibration.py: done, crit, task_tool, 2022-03, 2022-04
 bmodel_dis.py: done, crit, task_tool, 2022-06, 2022-08
 mlir2onnx.py: active, crit, task_tool, 2022-10, 2023-01
 
+section Functions
+cpu layer: active, crit, task_func, 2022-10, 2023-01
+layergroup improve: active, crit, task_func, 2022-10, 2023-01
+dynamic compile: active, crit, task_func, 2022-10, 2023-03
+mix precision: active, crit, task_func, 2022-11, 2023-03
+min/max refine: active, crit, task_func, 2022-12, 2023-03
+
 section NN Models Support
 Resnet50: done, crit, task_model, 2022-03, 2022-06
 Modilenet: done, crit, task_model, 2022-06, 2022-07
