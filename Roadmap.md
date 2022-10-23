@@ -24,19 +24,21 @@ Athena2 support : active, crit, task_chip, 2022-11, 2022-12
 
 section NN Framework Support
 ONNX Support : done, crit, task_NN, 2022-03, 2022-06
-TFlite support : done, crit, task_NN, 2022-06, 2022-08
+TFlite support : done, crit, task_NN, 2022-06, 2022-10
 Caffe support : done, crit, task_NN, 2022-09, 2022-10
 
 section Tools
 model_runner.py: done, crit, task_tool, 2022-03, 2022-04
 npz_tool.py: done, crit, task_tool, 2022-03, 2022-04
 run_calibration.py: done, crit, task_tool, 2022-03, 2022-04
-bmodel_dis.py: done, crit, task_tool, 2022-06, 2022-08
+bmodel_dis.py: done, crit, task_tool, 2022-06, 2022-09
 mlir2onnx.py: active, crit, task_tool, 2022-10, 2023-01
 
 section Functions
+layergroup basic: done, crit, task_func, 2022-05, 2022-06
+layergroup refine1: done, crit, task_func, 2022-08, 2022-10
+layergroup refine2: active, crit, task_func, 2022-10, 2023-01
 cpu layer: active, crit, task_func, 2022-10, 2023-01
-layergroup improve: active, crit, task_func, 2022-10, 2023-01
 dynamic compile: active, crit, task_func, 2022-10, 2023-03
 mix precision: active, crit, task_func, 2022-11, 2023-03
 min/max refine: active, crit, task_func, 2022-12, 2023-03
@@ -56,11 +58,12 @@ Senet: done, crit, task_model, 2022-08, 2022-09
 Inception: done, crit, task_model, 2022-08, 2022-09
 Yolov3: done, crit, task_model, 2022-08, 2022-09
 Resnet50_tflite: done, crit, task_model, 2022-06, 2022-08
-Modilenet_tflite: done, crit, task_model, 2022-08, 2022-09
-Inception_tflite: active, crit, task_model, 2022-10, 2022-11
+Modilenet_tflite: done, crit, task_model, 2022-08, 2022-10
+Inception_tflite: active, crit, task_model, 2022-09, 2022-11
 Yolov5_tflite: active, crit, task_model, 2022-11, 2022-12
 ssd_mobilenet: active, crit, task_model, 2022-12, 2023-01
 mobilebert: active, crit, task_model, 2022-12, 2023-01
 
 ```
+
 
