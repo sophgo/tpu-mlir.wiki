@@ -4,7 +4,7 @@ This document lists general directions of [TPU-MLIR](https://github.com/sophgo/t
 
 - keep regular sync with mlir from project [llvm-project](https://github.com/llvm/llvm-project).
 - continue maintaining high-quality, well-tested and documented modules.
-- support various neuron network modes, such as yolo, ssd, bert, etc.
+- support various neuron network models, such as yolo, ssd, bert, etc.
 - support various chips, especially SOPHGO TPU, such as BM1684x, BM1684, CV183x, etc.
 - keep high performance and hign accuraccy, especially for INT8 quantization models.
 - support various tools to improve development conveniently and efficiently.
