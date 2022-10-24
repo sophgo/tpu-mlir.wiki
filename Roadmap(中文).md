@@ -1,6 +1,6 @@
 本文介绍[TPU-MLIR](https://github.com/sophgo/tpu-mlir)的开发方向，包括主要目标、计划等等
 
-## 主要 目标
+## 主要目标
 
 - 保持定期同步最新的[llvm-project](https://github.com/llvm/llvm-project)
 - 持续维护高质量、易测试和文档化的功能模块
@@ -9,7 +9,7 @@
 - 保证充分发挥芯片的性能，以及高精度，特别是INT8量化模型
 - 支持各种有利于开发的便捷工具，方便调试或提升开发效率
 
-## Plans
+## 计划
 
 ``` mermaid
 gantt
