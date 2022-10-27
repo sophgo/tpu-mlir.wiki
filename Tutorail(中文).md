@@ -1,4 +1,4 @@
-# 综述
+# 简介
 
 TPU-MLIR是算能智能AI芯片的TPU编译器工程。该工程提供了一套完整的工具链，其可以将不同框架下预训练的神经网络，转化为可以在算能TPU上高效运算的二进制文件 BModel 。代码已经开源到 [GitHub](https://github.com/sophgo/tpu-mlir) 。TPU-MLIR提供了一种使用MLIR工程对DSA定制编译器的方式，该工程目前支持Sophgo的TPU芯片，包含1684X，1684以及18xx，也用于支持后续更多芯片。TPU-MLIR作为Sophgo的开源编译器工程，将长期用于支持Sophgo芯片的发展。
 
@@ -81,7 +81,7 @@ TPU-MLIR中提供两级抽象描述TOP和TPU层。
 
 # 调试
 
-TPU-MLIR可以依赖MLIR的工程提供强大的分析工具来[debug](https://mlir.llvm.org/getting_started/Debugging/)。这里介绍一些TPU-MLIR额外的调试方式：
+TPU-MLIR可以依赖MLIR工程提供的强大分析工具来[debug](https://mlir.llvm.org/getting_started/Debugging/)。这里介绍一些TPU-MLIR额外的调试方式：
 
 1. 算子级测试：
 
@@ -120,14 +120,14 @@ TPU-MLIR可以依赖MLIR的工程提供强大的分析工具来[debug](https://m
 
 1. TPU-MLIR已经添加了vscode的配置，使用vscode开发会比较容易；
 2. 推荐使用[Netron](https://github.com/lutzroeder/netron)来查看原始模型；
-3. MLIR代码有量化的语法定义，可以对vscode添加相关的语法高亮插件来提升效率；
+3. MLIR代码有良好的语法定义，可以对vscode添加相关的语法高亮插件来提升效率；
 4. 如果有条件，可以安装[LSP Server](https://mlir.llvm.org/docs/Tools/MLIRLSP/)提升编写TableGen/MLIR文件的效率。
 
 # 如何贡献
 
 ## 修改文档
 
-TPU-MLIR的文档位于[tpu-mlir/doc](https://github.com/sophgo/tpu-mlir/tree/master/doc)，并使用[reStructuredText](https://en.wikipedia.org/wiki/ReStructuredText)格式来编写，该格式和Markdown类似，都是        文档标记语言，但是语法上有很大差别。关于Rst文档语法部分，可以参考[Sphinx/Rest Memo](https://rest-sphinx-memo.readthedocs.io/en/latest/index.html)。
+TPU-MLIR的文档位于[tpu-mlir/doc](https://github.com/sophgo/tpu-mlir/tree/master/doc)，并使用[reStructuredText](https://en.wikipedia.org/wiki/ReStructuredText)格式来编写，该格式和Markdown类似，都是文档标记语言，但是语法上有很大差别。关于Rst文档语法部分，可以参考[Sphinx/Rest Memo](https://rest-sphinx-memo.readthedocs.io/en/latest/index.html)。
 
 Rst文档可以输出多种格式的最终文件，TPU-MLIR主要输出的格式为PDF和HTML。
 
