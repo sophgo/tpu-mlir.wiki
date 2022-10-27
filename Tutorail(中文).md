@@ -139,7 +139,7 @@ Rst文档可以输出多种格式的最终文件，TPU-MLIR主要输出的格式
 
 2. 经过步骤1，此时的网络已经从外部框架转化为MLIR格式。如果该算子可以优化合并，那么可以通过添加[Canonicalize](https://github.com/sophgo/tpu-mlir/tree/master/lib/Dialect/Top/Canonicalize)优化pattern，把图进一步简化，适合后续计算。添加Canonicalize优化需要在对应的TOP算子定义的时候设置 `hasConstantMaterializer=1`，细节可以参考[Canonicalization](https://mlir.llvm.org/docs/Canonicalization/)。以下为一个TOP层Op的定义，对应的优化实现为[Scale.cpp](https://github.com/sophgo/tpu-mlir/blob/master/lib/Dialect/Top/Canonicalize/Scale.cpp)。
 
-   ```json
+   ``` mlir
    def Top_ScaleOp: Top_Op<"Scale", [SupportFuseRelu, InOutSameShape]> {
      let summary = "Scale operator";
      let description = [{
@@ -160,7 +160,7 @@ Rst文档可以输出多种格式的最终文件，TPU-MLIR主要输出的格式
 
    * TPU-MLIR中大量使用[Interface](https://mlir.llvm.org/docs/Interfaces/)对Operation添加扩展功能。TOP dialect中有效的Interfeace有[InferenceInterface](https://github.com/sophgo/tpu-mlir/blob/master/include/tpu_mlir/Interfaces/InferenceInterface.td)，[FlopsInterface](https://github.com/sophgo/tpu-mlir/blob/master/include/tpu_mlir/Interfaces/FlopsInterface.td)。如果添加了对应的Interface，那么就需要实现相应的逻辑。在TOP dialect中，由于所有的Op都需要做前向运算，得到中间计算结果与原始模型的推理结果做比较（保证转化的正确性），所以TOP dialect的Op大部分都需要有InferenceInterface。FlopsInterface用于Op计算FLOPS，以便测量模型的计算量和优化性能。下边是TPU-MLIR定义的TOP Op的两个模版，`Top_BaseOp`用于不需要计算的Op，如`Input`，`Weight`和`None`。`Top_Op`适合需要计算的Op，如`BatchNorm`，`Conv`等。
 
-     ```c++
+     ``` mlir
      class Top_BaseOp<string mnemonic, list<Trait> traits = []> :
          Op<Top_Dialect, mnemonic, !listconcat(traits,[NoSideEffect])> ;
      
