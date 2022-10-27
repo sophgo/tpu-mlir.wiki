@@ -1,6 +1,6 @@
 # 综述
 
-TPU-MLIR是算能智能AI芯片的TPU编译器工程。该工程提供了一套完整的工具链，其可以将不同框架下预训练的神经网络，转化为可以在算能TPU上高效运算的二进制文件 BModel 。代码已经开源到 [GitHub](https://github.com/sophgo/tpu-mlir) 。TPU-MLIR提供了一种使用MLIR工程对DSA定制编译器的方式，该工程目前支持Sophgo的TPU芯片，包含1684X，1684以及1880，也用于支持后续更多芯片。TPU-MLIR作为Sophgo的开源编译器工程，将长期用于支持Sophgo芯片的发展。
+TPU-MLIR是算能智能AI芯片的TPU编译器工程。该工程提供了一套完整的工具链，其可以将不同框架下预训练的神经网络，转化为可以在算能TPU上高效运算的二进制文件 BModel 。代码已经开源到 [GitHub](https://github.com/sophgo/tpu-mlir) 。TPU-MLIR提供了一种使用MLIR工程对DSA定制编译器的方式，该工程目前支持Sophgo的TPU芯片，包含1684X，1684以及18xx，也用于支持后续更多芯片。TPU-MLIR作为Sophgo的开源编译器工程，将长期用于支持Sophgo芯片的发展。
 
 本文档用于描述TPU-MLIR工程代码结构并提供例子用于指导开发者入门。同时提供一写辅助信息用于帮助开发者理解整个编译结构和背后的逻辑。
 
