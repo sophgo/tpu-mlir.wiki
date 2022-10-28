@@ -55,7 +55,7 @@ Sophgo TPU的可执行文件为自定义的二进制数据，称作BModel。BMod
 * [model_transform.py](https://github.com/sophgo/tpu-mlir/blob/master/python/tools/model_transform.py)将模型转成mlir文件；
 * [model_deploy.py](https://github.com/sophgo/tpu-mlir/blob/master/python/tools/model_deploy.py)将mlir转成对应计算的BModel。
 
-关于CUI使用细节，可以参考[用户界面](https://github.com/sophgo/tpu-mlir/blob/master/doc/developer_manual/source_zh/03_user_interface.rst)。
+关于CLI使用细节，可以参考[用户界面](https://github.com/sophgo/tpu-mlir/blob/master/doc/developer_manual/source_zh/03_user_interface.rst)。
 
 # 添加后端
 
